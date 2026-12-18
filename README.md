@@ -1,219 +1,57 @@
-# Anushka Gupta's Portfolio
+<h1 align="center">Hi, I'm Anushka Gupta 👋</h1>
+<p align="center"><b>Software engineer building intelligent systems</b> - AI/ML, Python, full stack</p>
 
-Welcome to my portfolio! I'm Anushka Gupta, a driven software engineer with a passion for building intelligent systems. Here, you'll find a showcase of my projects, experience, and achievements. Let's dive in!
-
----
-
-## Projects
-
-### Expense Tracker
-
-A client-side personal finance application with category-based filtering, visual summaries, and persistent local storage.
-
-| Attribute | Details |
-|-----------|---------|
-| Stack | JavaScript, HTML5, CSS3 |
-| Scope | Client-side SPA |
-| Key Features | Category filters, Local storage persistence, Summary views |
-| Domain | Frontend Web Development |
-| Repository | [View on GitHub](https://github.com/Anushka0511/expense-tracker) |
-
-### Netflix Clone
-
-A pixel-accurate recreation of the Netflix landing page demonstrating advanced CSS layout and responsive design skills.
-
-| Attribute | Details |
-|-----------|---------|
-| Stack | HTML5, CSS3, JavaScript |
-| Scope | Static multi-section landing page |
-| Key Features | Responsive layout, Pixel-accurate UI, CSS animations |
-| Domain | Frontend Engineering |
-| Repository | [View on GitHub](https://github.com/Anushka0511/netflix-clone) |
-
-### Car Running Game
-
-A browser-based 2D game at 60fps with dynamic obstacle generation and collision detection on HTML Canvas.
-
-| Attribute | Details |
-|-----------|---------|
-| Stack | JavaScript, HTML Canvas API |
-| Scope | Browser game |
-| Key Features | 60fps animation loop, Collision detection, Difficulty scaling |
-| Domain | Game Development / Frontend |
-| Repository | [View on GitHub](https://github.com/Anushka0511/car-racing) |
-
-### Currency Converter
-
-A real-time currency conversion tool consuming live exchange rate data from a public REST API.
-
-| Attribute | Details |
-|-----------|---------|
-| Stack | Python, REST API, Requests |
-| Scope | CLI / utility tool |
-| Key Features | Live exchange rates, Multi-currency support, Error handling |
-| Domain | Backend / API Integration |
-| Repository | [View on GitHub](https://github.com/Anushka0511) |
-
-### Tic Tac Toe & Snake Water Gun
-
-Classic logic games built using OOP principles in Python and C, with complete win/draw detection.
-
-| Attribute | Details |
-|-----------|---------|
-| Stack | Python, C |
-| Scope | CLI games |
-| Key Features | OOP design, Win detection, Replay loop |
-| Domain | DSA / Logic Programming |
-| Repository | [View on GitHub](https://github.com/Anushka0511) |
+<p align="center">
+  <a href="[YOUR LINKEDIN URL]"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white"></a>
+  <a href="mailto:[YOUR EMAIL]"><img src="https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white"></a>
+</p>
 
 ---
+
+## About
+I build AI/ML and full stack projects, and I'm currently exploring LLM APIs and agent frameworks (Claude, MCP). I've completed 2 internships, participated in Smart India Hackathon, and earned certifications from Anthropic, Microsoft and Forage.
+
+**Open to:** AI/ML and Software Engineering internships [UPDATE YEAR] | research collaborations | hackathon teams
+
+## Featured Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| [Text2sql-clarification](https://github.com/Vipa88gupta/Text2sql-clarification) | Text-to-SQL system with self-consistency-based ambiguity detection and persistent clarification memory | Python |
+| [spair](https://github.com/Vipa88gupta/spair) | [ONE LINE: WHAT IS SPAIR?] | C++ |
+| [railsync-ai](https://github.com/Vipa88gupta/railsync-ai) | [ONE LINE] | Python |
+| [codec-ml-projects](https://github.com/Vipa88gupta/codec-ml-projects) | [ONE LINE] | Python |
+| [Expense Tracker](https://github.com/Anushka0511/expense-tracker) | Personal finance app with category filters and local storage | JavaScript, HTML, CSS |
+| [Car Running Game](https://github.com/Anushka0511/car-racing) | 60fps 2D browser game with collision detection and difficulty scaling | JavaScript, Canvas |
 
 ## Experience
 
-**Full Stack Web Development Intern** ??? Soft Nexis Technology
-`January 2025 ??? February 2025 ?? 1 Month`
+**Full Stack Web Development Intern - Soft Nexis Technology** (Jan - Feb 2025)
+- Built and deployed full-stack web apps with HTML, CSS, JavaScript and Python
+- Worked in an agile Git/GitHub workflow with sprint planning, standups and code reviews
 
-- Built and deployed full-stack web apps using HTML, CSS, JavaScript, and Python
-- Collaborated via Git/GitHub in a professional agile workflow
-- Participated in sprint planning, standups, and code reviews
-- Delivered production-ready features across frontend and backend
-
-`HTML` `CSS` `JavaScript` `Python` `Git` `Agile`
-
-**AI Intern** ??? Code Technologies
-`February 2025 ??? March 2025 ?? 2 Weeks`
-
+**AI Intern - Code Technologies** (Feb - Mar 2025)
 - Applied Python and ML to automate repetitive code-level operations
 - Integrated AI-assisted development tools into existing pipelines
-- Hands-on AI implementation beyond theoretical coursework
 
-`Python` `Machine Learning` `AI Integration` `Automation`
+## Tech Stack
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
 
-## Achievements
+## Currently
+- Learning: advanced ML architectures, Azure, system design
+- Building: AI/ML and IoT projects, Python-backed web apps
+- Exploring: LLM APIs, agent frameworks, embedded systems, open source
 
-<div align="center">
+## Hackathons
+- Smart India Hackathon - AI / IoT solution (National)
+- E-Summit, IIIT Delhi - Entrepreneurship and technology (Inter-college)
 
-| Recognition | Details |
-|:-----------:|:-------:|
-| Projects Shipped | 10+ |
-| Certifications Earned | 7 |
-| Professional Internships | 2 |
-| Hackathons Participated | 2 |
-| Programming Languages | 5+ |
-
-</div>
-
----
-
-## Certifications
-
-**Anthropic**
-
-<p>
-  <img src="https://img.shields.io/badge/Claude%20Code%20in%20Action-7b2fff?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Building%20with%20the%20Claude%20API-7b2fff?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Introduction%20to%20MCP-7b2fff?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>
-
-**Microsoft**
-
-<p>
-  <img src="https://img.shields.io/badge/AI%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure%20Machine%20Learning%20Training-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-</p>
-
-**Forage**
-
-<p>
-  <img src="https://img.shields.io/badge/Software%20Engineering%20Job%20Simulation-22c55e?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cybersecurity%20Job%20Simulation-22c55e?style=for-the-badge&logoColor=white" />
-</p>
-
----
-
-## Hackathons & Competitions
-
-| Event | Track | Level |
-|-------|-------|-------|
-| Smart India Hackathon | AI / IoT Solution Development | National |
-| E-Summit ??? IIIT Delhi | Entrepreneurship & Technology Innovation | Inter-College |
-
----
-
-## At a Glance
-
-<div align="center">
-
-| Metric | Value |
-|:------:|:-----:|
-
-| Internships | 2 |
-| Hackathons | 2 |
-| Projects Built | 10+ |
-| Languages Used | 5+ |
-
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-Most%20Used-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-Frontend%20Core-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-Systems%20%26%20Logic-00599C?style=for-the-badge&logo=c&logoColor=white" />
-</div>
-
----
-
-## Current Focus
-
-```yaml
-learning:
-  - Advanced ML model architectures
-  - Microsoft Azure cloud services and deployments
-  - System design principles for scalable applications
-
-building:
-  - AI/ML and IoT projects solving real-world problems
-  - Full stack web applications with Python backends
-  - CLI tools and automation pipelines
-
-exploring:
-  - LLM APIs and agent frameworks (Claude, MCP)
-  - Embedded systems and smart device integration
-  - Open source contribution
-
-open_to:
-  - AI/ML Engineering Internships (2025)
-  - Software Development Engineer Internships (2025)
-  - Research collaborations in AI/IoT
-  - Hackathon teams and open source projects
-```
-
----
-
-## Connect
-
-<div align="center">
-  <a href="https://linkedin.com/in/anushka-gupta-73515a295">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:anushkagupta.ag2006@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Anushka0511">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</div>
-
----
-
-<div align="center">
-  <i>Engineering intelligent systems. One commit at a time.</i>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=120&section=footer&animation=twinkling" />
-</div>
-
+<p align="center"><i>Engineering intelligent systems. One commit at a time.</i></p>
