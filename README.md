@@ -59,11 +59,8 @@ The snake below is generated from my GitHub contribution graph. The workflow in 
 
 ## 🏆 Achievements & certificates
 
-- 🥇 GitHub achievements: [view the achievements shown on my GitHub profile](https://github.com/Vipa88gupta?tab=achievements)
-- 🎓 Certificates: _Add verified certificate title, issuer, and link here._
+- 🥇 GitHub achievements: [view the achievements shown on my GitHub profile](https://github.com/Vipa88gupta?tab=achievements)_
 - 🌟 Highlights: [RailSync AI](https://github.com/Vipa88gupta/railsync-ai) · [Text2SQL Clarification](https://github.com/Vipa88gupta/Text2sql-clarification)
-
-> Add a certificate only when you have its real title and public verification link. You can also replace this section with awards, hackathons, or milestones you want to share.
 
 ## 🤝 Connect
 
