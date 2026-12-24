@@ -34,27 +34,25 @@ I’m Anushka, a software builder interested in applied AI, decision support, op
   </tr>
 </table>
 
-## 📊 GitHub activity
+## 📊 Contribution activity & streak
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vipa88gupta&show_icons=true&hide_border=true&bg_color=00000000&title_color=36D6B0&icon_color=5D8BFF&text_color=9FB3C8" alt="GitHub stats for Vipa88gupta" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vipa88gupta&layout=compact&hide_border=true&bg_color=00000000&title_color=36D6B0&text_color=9FB3C8" alt="Most used languages" />
-</div>
+My streak card and the animated snake below both reflect my GitHub contribution activity. The snake moves through the contribution calendar; the workflow refreshes it daily.
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Vipa88gupta&hide_border=true&background=00000000&ring=36D6B0&fire=5D8BFF&currStreakLabel=36D6B0&sideLabels=9FB3C8&dates=7890A5&currStreakNum=F5F8FC&sideNums=F5F8FC" alt="GitHub contribution streak" />
 </div>
 
-## 🐍 Contribution snake
-
-The snake below is generated from my GitHub contribution graph. The workflow in `.github/workflows/snake.yml` refreshes it daily.
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vipa88gupta/Vipa88gupta/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vipa88gupta/Vipa88gupta/output/github-snake.svg" />
-    <img alt="Animated snake moving through my GitHub contribution graph" src="https://raw.githubusercontent.com/Vipa88gupta/Vipa88gupta/output/github-snake.svg" width="100%" />
+    <img alt="Animated snake moving through my GitHub contribution calendar" src="https://raw.githubusercontent.com/Vipa88gupta/Vipa88gupta/output/github-snake.svg" width="100%" />
   </picture>
+</div>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vipa88gupta&show_icons=true&hide_border=true&bg_color=00000000&title_color=36D6B0&icon_color=5D8BFF&text_color=9FB3C8" alt="GitHub stats for Vipa88gupta" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vipa88gupta&layout=compact&hide_border=true&bg_color=00000000&title_color=36D6B0&text_color=9FB3C8" alt="Most used languages" />
 </div>
 
 ## 🏆 Achievements & certificates
@@ -73,3 +71,4 @@ The snake below is generated from my GitHub contribution graph. The workflow in 
 <div align="center">
   <sub>Thanks for stopping by — keep building useful things ✨</sub>
 </div>
+
